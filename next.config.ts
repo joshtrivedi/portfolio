@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next';
 
-const BASE_PATH = '/portfolio';
+const BASE_PATH = "";
 
 const nextConfig: NextConfig = {
   output: 'export',
